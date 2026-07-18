@@ -1,1 +1,3708 @@
-[]
+[
+    {
+        "id": "9c933694136fbd02",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "bd650708.eb5208",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": true,
+        "info": ""
+    },
+    {
+        "id": "9c4ba9150e531de9",
+        "type": "group",
+        "z": "9c933694136fbd02",
+        "name": "show data tables",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "6dabe005d055a034",
+            "e9ed81060487d1bb",
+            "d49b7047958cb18f"
+        ],
+        "x": 114,
+        "y": 899,
+        "w": 1112,
+        "h": 82
+    },
+    {
+        "id": "6142cefe41a311f0",
+        "type": "group",
+        "z": "9c933694136fbd02",
+        "name": "insert data tables via msg.topic",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "e4e4ff38943146ab",
+            "7d45a0c2d49b65c8",
+            "7ae3ac795b2c1bb9"
+        ],
+        "x": 94,
+        "y": 1099,
+        "w": 952,
+        "h": 82
+    },
+    {
+        "id": "87863c7ea8081498",
+        "type": "group",
+        "z": "9c933694136fbd02",
+        "name": "insert data tables prepared statement",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "8ad0cff59ed9fdc6",
+            "3e1234abfdc5fa06",
+            "c7b6fb9ee77a9c2d"
+        ],
+        "x": 94,
+        "y": 1199,
+        "w": 952,
+        "h": 82
+    },
+    {
+        "id": "e95c74bb0b91b53b",
+        "type": "group",
+        "z": "9c933694136fbd02",
+        "name": "insert data via batch without response",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "952891a9be030130",
+            "4aee978aaff33c38",
+            "fda5d5f39a136179"
+        ],
+        "x": 94,
+        "y": 1299,
+        "w": 952,
+        "h": 82
+    },
+    {
+        "id": "7a62e9abe1c001ed",
+        "type": "group",
+        "z": "9c933694136fbd02",
+        "name": "show data tables",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "36c6ce9e874e6328",
+            "98eebe4d2a6b5fa2",
+            "bf517c8889c13fef"
+        ],
+        "x": 234,
+        "y": 999,
+        "w": 1072,
+        "h": 82
+    },
+    {
+        "id": "7a31703617a9d88b",
+        "type": "ui_tab",
+        "name": "Home",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "56e8a8369b7da85e",
+        "type": "ui_tab",
+        "name": "Users",
+        "icon": "dashboard",
+        "order": 2,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "2c067b6e2f18e4b2",
+        "type": "ui_group",
+        "name": "Users",
+        "tab": "7a31703617a9d88b",
+        "order": 1,
+        "disp": true,
+        "width": "35",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "7fb11560e2c70c55",
+        "type": "ui_group",
+        "name": " Create New Users",
+        "tab": "56e8a8369b7da85e",
+        "order": 2,
+        "disp": true,
+        "width": "8",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "0f811ba6ed066225",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "0aa6dca151a90af5",
+        "type": "ui_spacer",
+        "z": "9c933694136fbd02",
+        "name": "spacer",
+        "group": "7fb11560e2c70c55",
+        "order": 2,
+        "width": 2,
+        "height": 1
+    },
+    {
+        "id": "9c90e77966ac0ade",
+        "type": "ui_spacer",
+        "z": "9c933694136fbd02",
+        "name": "spacer",
+        "group": "7fb11560e2c70c55",
+        "order": 3,
+        "width": 2,
+        "height": 1
+    },
+    {
+        "id": "e36554a311894a79",
+        "type": "sqlitedb",
+        "db": "C:\\Users\\Dharma Engginering\\.node-red\\projects\\node-red-DB\\database\\app.db",
+        "mode": "RWC"
+    },
+    {
+        "id": "5912c9ea.eb4668",
+        "type": "serial-port",
+        "serialport": "/dev/ttyUSB0",
+        "serialbaud": "4800",
+        "databits": "8",
+        "parity": "none",
+        "stopbits": "1",
+        "waitfor": "",
+        "dtr": "none",
+        "rts": "none",
+        "cts": "none",
+        "dsr": "none",
+        "newline": "\\n",
+        "bin": "false",
+        "out": "char",
+        "addchar": "",
+        "responsetimeout": "10000"
+    },
+    {
+        "id": "af19ccee6f6cf48d",
+        "type": "ui_tab",
+        "name": "Main",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "95222d0620033ee1",
+        "type": "ui_tab",
+        "name": "Manual",
+        "icon": "dashboard",
+        "order": 3,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "9802eb3e.7af348",
+        "type": "ui_group",
+        "name": "Weight",
+        "tab": "af19ccee6f6cf48d",
+        "order": 1,
+        "disp": true,
+        "width": "9",
+        "collapse": false
+    },
+    {
+        "id": "c290d607.3e9818",
+        "type": "ui_group",
+        "name": "Status ",
+        "tab": "af19ccee6f6cf48d",
+        "order": 2,
+        "disp": true,
+        "width": "9",
+        "collapse": false
+    },
+    {
+        "id": "bc3635cd.8c14d8",
+        "type": "ui_group",
+        "name": "Instruction",
+        "tab": "af19ccee6f6cf48d",
+        "order": 3,
+        "disp": true,
+        "width": "18",
+        "collapse": false
+    },
+    {
+        "id": "44714676.6ac438",
+        "type": "ui_group",
+        "name": "WEIGHING SCALE",
+        "tab": "95222d0620033ee1",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "b287fa95.cf6238",
+        "type": "ui_group",
+        "name": "Manual Button",
+        "tab": "95222d0620033ee1",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "83996657551cf079",
+        "type": "ui_group",
+        "name": "Bin",
+        "tab": "7a31703617a9d88b",
+        "order": 2,
+        "disp": true,
+        "width": "35",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "ee2d3c8e6193a199",
+        "type": "ui_text_input",
+        "z": "9c933694136fbd02",
+        "name": "username",
+        "label": "username",
+        "tooltip": "",
+        "group": "7fb11560e2c70c55",
+        "order": 1,
+        "width": 6,
+        "height": "1",
+        "passthru": true,
+        "mode": "text",
+        "delay": 300,
+        "topic": "username",
+        "sendOnBlur": true,
+        "className": "",
+        "topicType": "str",
+        "x": 940,
+        "y": 380,
+        "wires": [
+            [
+                "b4111db9ada80153"
+            ]
+        ]
+    },
+    {
+        "id": "f4c71164cc4d5df4",
+        "type": "ui_text_input",
+        "z": "9c933694136fbd02",
+        "name": "password",
+        "label": "password",
+        "tooltip": "",
+        "group": "7fb11560e2c70c55",
+        "order": 1,
+        "width": 6,
+        "height": "1",
+        "passthru": true,
+        "mode": "text",
+        "delay": 300,
+        "topic": "password",
+        "sendOnBlur": true,
+        "className": "",
+        "topicType": "str",
+        "x": 940,
+        "y": 440,
+        "wires": [
+            [
+                "b4111db9ada80153"
+            ]
+        ]
+    },
+    {
+        "id": "3780e17af7489cd4",
+        "type": "ui_text_input",
+        "z": "9c933694136fbd02",
+        "name": "fullname",
+        "label": "fullname",
+        "tooltip": "",
+        "group": "7fb11560e2c70c55",
+        "order": 1,
+        "width": 6,
+        "height": "1",
+        "passthru": true,
+        "mode": "text",
+        "delay": 300,
+        "topic": "fullname",
+        "sendOnBlur": true,
+        "className": "",
+        "topicType": "str",
+        "x": 940,
+        "y": 500,
+        "wires": [
+            [
+                "b4111db9ada80153"
+            ]
+        ]
+    },
+    {
+        "id": "4363a2dbb84f3c81",
+        "type": "ui_button",
+        "z": "9c933694136fbd02",
+        "name": "Submit",
+        "group": "7fb11560e2c70c55",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Submit",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "users",
+        "payloadType": "flow",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 100,
+        "y": 420,
+        "wires": [
+            [
+                "3c99c47bc2b15951"
+            ]
+        ]
+    },
+    {
+        "id": "93fbad20ab10ada6",
+        "type": "sqlite",
+        "z": "9c933694136fbd02",
+        "mydb": "e36554a311894a79",
+        "sqlquery": "prepared",
+        "sql": "INSERT INTO users (id, username, password, fullname) VALUES (null, $username, $password, $fullname);",
+        "name": "DB",
+        "x": 430,
+        "y": 340,
+        "wires": [
+            [
+                "593f827705e960eb"
+            ]
+        ]
+    },
+    {
+        "id": "3c99c47bc2b15951",
+        "type": "function",
+        "z": "9c933694136fbd02",
+        "name": "function 2",
+        "func": "let user = flow.get(\"users\") || {};\nmsg.params = {\n    $username: user.username,\n    $password: user.password,\n    $fullname: user.fullname\n};\n\nlet clearusername = { payload: \"\" };\nlet clearpassword = { payload: \"\" };\nlet clearfullname = { payload: \"\" };\n\nreturn [msg, clearusername, clearpassword, clearfullname ];",
+        "outputs": 4,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 260,
+        "y": 420,
+        "wires": [
+            [
+                "93fbad20ab10ada6"
+            ],
+            [
+                "07d227dfcf3927f9"
+            ],
+            [
+                "3bc8173fdd5a2947"
+            ],
+            [
+                "f6a2396b408beac2"
+            ]
+        ]
+    },
+    {
+        "id": "b4111db9ada80153",
+        "type": "function",
+        "z": "9c933694136fbd02",
+        "name": "function 1",
+        "func": "let user = flow.get(\"users\") || {};\n\nuser[msg.topic] = msg.payload;\n\nflow.set(\"users\", user);\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1160,
+        "y": 440,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "630dd2632e6ce3b7",
+        "type": "comment",
+        "z": "9c933694136fbd02",
+        "name": "",
+        "info": "// Ambil data yang disimpan dari Text Input\nlet user = flow.get(\"user\") || {};\n\n// Validasi\nif (!user.username || !user.password || !user.fullname) {\n    node.warn(\"Semua field wajib diisi\");\n    return null;\n}\n\n// Query SQLite\nlet dbMsg = {\n    topic: `\n        INSERT INTO users\n        (username, password, fullname)\n        VALUES (?, ?, ?)\n    `,\n    payload: [\n        user.username,\n        user.password,\n        user.fullname\n    ]\n};\nreturn dbMsg;\n\n// // Hapus data di memory\n// flow.set(\"user\", {});\n\n// // Pesan untuk mengosongkan Text Input\n// let clearUsername = { payload: \"\" };\n// let clearPassword = { payload: \"\" };\n// let clearFullname = { payload: \"\" };\n\n// // Output:\n// // 1 = SQLite\n// // 2 = FullName\n// // 3 = Username\n// // 4 = Password\n// return [\n//     dbMsg,\n//     clearUsername,\n//     clearPassword,\n//     clearFullname\n//",
+        "x": 120,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "6dabe005d055a034",
+        "type": "inject",
+        "z": "9c933694136fbd02",
+        "g": "9c4ba9150e531de9",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 220,
+        "y": 940,
+        "wires": [
+            [
+                "e9ed81060487d1bb"
+            ]
+        ]
+    },
+    {
+        "id": "e9ed81060487d1bb",
+        "type": "sqlite",
+        "z": "9c933694136fbd02",
+        "g": "9c4ba9150e531de9",
+        "mydb": "e36554a311894a79",
+        "sqlquery": "fixed",
+        "sql": "select * from users;",
+        "name": "",
+        "x": 660,
+        "y": 940,
+        "wires": [
+            [
+                "d49b7047958cb18f"
+            ]
+        ]
+    },
+    {
+        "id": "d49b7047958cb18f",
+        "type": "debug",
+        "z": "9c933694136fbd02",
+        "g": "9c4ba9150e531de9",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1120,
+        "y": 940,
+        "wires": []
+    },
+    {
+        "id": "e4e4ff38943146ab",
+        "type": "inject",
+        "z": "9c933694136fbd02",
+        "g": "6142cefe41a311f0",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 200,
+        "y": 1140,
+        "wires": [
+            [
+                "7ae3ac795b2c1bb9"
+            ]
+        ]
+    },
+    {
+        "id": "7d45a0c2d49b65c8",
+        "type": "sqlite",
+        "z": "9c933694136fbd02",
+        "g": "6142cefe41a311f0",
+        "mydb": "e36554a311894a79",
+        "sqlquery": "msg.topic",
+        "sql": "select * from binhost;",
+        "name": "",
+        "x": 740,
+        "y": 1140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7ae3ac795b2c1bb9",
+        "type": "function",
+        "z": "9c933694136fbd02",
+        "g": "6142cefe41a311f0",
+        "name": "function 3",
+        "func": "msg.topic = \"INSERT INTO binhost (id, name, host) VALUES (null, $val1, $val2)\";\nmsg.payload = ['Trimming', '2-B2-003'];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 1140,
+        "wires": [
+            [
+                "7d45a0c2d49b65c8"
+            ]
+        ]
+    },
+    {
+        "id": "8ad0cff59ed9fdc6",
+        "type": "inject",
+        "z": "9c933694136fbd02",
+        "g": "87863c7ea8081498",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 200,
+        "y": 1240,
+        "wires": [
+            [
+                "c7b6fb9ee77a9c2d"
+            ]
+        ]
+    },
+    {
+        "id": "3e1234abfdc5fa06",
+        "type": "sqlite",
+        "z": "9c933694136fbd02",
+        "g": "87863c7ea8081498",
+        "mydb": "e36554a311894a79",
+        "sqlquery": "prepared",
+        "sql": "INSERT INTO binhost (id, name, host) VALUES (null, $val1, $val2);",
+        "name": "",
+        "x": 740,
+        "y": 1240,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "c7b6fb9ee77a9c2d",
+        "type": "function",
+        "z": "9c933694136fbd02",
+        "g": "87863c7ea8081498",
+        "name": "function 4",
+        "func": "msg.params = { \n    $val1 : 'Molding',\n    $val2 : '2-B2-004',\n    }\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 1240,
+        "wires": [
+            [
+                "3e1234abfdc5fa06"
+            ]
+        ]
+    },
+    {
+        "id": "952891a9be030130",
+        "type": "inject",
+        "z": "9c933694136fbd02",
+        "g": "e95c74bb0b91b53b",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 200,
+        "y": 1340,
+        "wires": [
+            [
+                "fda5d5f39a136179"
+            ]
+        ]
+    },
+    {
+        "id": "4aee978aaff33c38",
+        "type": "sqlite",
+        "z": "9c933694136fbd02",
+        "g": "e95c74bb0b91b53b",
+        "mydb": "e36554a311894a79",
+        "sqlquery": "batch",
+        "sql": "INSERT INTO binhost (id, name, host) VALUES (null, $val1, $val2);",
+        "name": "",
+        "x": 740,
+        "y": 1340,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "fda5d5f39a136179",
+        "type": "function",
+        "z": "9c933694136fbd02",
+        "g": "e95c74bb0b91b53b",
+        "name": "function 5",
+        "func": "msg.topic = \"INSERT INTO binhost (id, name, host) VALUES (null, 'Forming', '2-B1-001');INSERT INTO binhost (id, name, host) VALUES (null, 'Stacking', '2-B1-003');\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 1340,
+        "wires": [
+            [
+                "4aee978aaff33c38"
+            ]
+        ]
+    },
+    {
+        "id": "36c6ce9e874e6328",
+        "type": "inject",
+        "z": "9c933694136fbd02",
+        "g": "7a62e9abe1c001ed",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 340,
+        "y": 1040,
+        "wires": [
+            [
+                "98eebe4d2a6b5fa2"
+            ]
+        ]
+    },
+    {
+        "id": "98eebe4d2a6b5fa2",
+        "type": "sqlite",
+        "z": "9c933694136fbd02",
+        "g": "7a62e9abe1c001ed",
+        "mydb": "e36554a311894a79",
+        "sqlquery": "fixed",
+        "sql": "create table waste {\n    id INTEGER PRIMARY KEY AUTOINCREMENT,\n    name TEXT NOT NULL,\n    line TEXT NOT NULL\n}",
+        "name": "",
+        "x": 780,
+        "y": 1040,
+        "wires": [
+            [
+                "bf517c8889c13fef"
+            ]
+        ]
+    },
+    {
+        "id": "bf517c8889c13fef",
+        "type": "debug",
+        "z": "9c933694136fbd02",
+        "g": "7a62e9abe1c001ed",
+        "name": "debug 1",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1200,
+        "y": 1040,
+        "wires": []
+    },
+    {
+        "id": "347dbbf7b5ba1fa8",
+        "type": "link in",
+        "z": "9c933694136fbd02",
+        "name": "link in 1",
+        "links": [
+            "f6a2396b408beac2"
+        ],
+        "x": 785,
+        "y": 500,
+        "wires": [
+            [
+                "3780e17af7489cd4"
+            ]
+        ]
+    },
+    {
+        "id": "f6a2396b408beac2",
+        "type": "link out",
+        "z": "9c933694136fbd02",
+        "name": "link out 1",
+        "mode": "link",
+        "links": [
+            "347dbbf7b5ba1fa8"
+        ],
+        "x": 425,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "8ebf1b93200faf34",
+        "type": "link in",
+        "z": "9c933694136fbd02",
+        "name": "link in 2",
+        "links": [
+            "3bc8173fdd5a2947"
+        ],
+        "x": 785,
+        "y": 440,
+        "wires": [
+            [
+                "f4c71164cc4d5df4"
+            ]
+        ]
+    },
+    {
+        "id": "db0aa42cbcd29bd0",
+        "type": "link in",
+        "z": "9c933694136fbd02",
+        "name": "link in 3",
+        "links": [
+            "07d227dfcf3927f9"
+        ],
+        "x": 775,
+        "y": 380,
+        "wires": [
+            [
+                "ee2d3c8e6193a199"
+            ]
+        ]
+    },
+    {
+        "id": "3bc8173fdd5a2947",
+        "type": "link out",
+        "z": "9c933694136fbd02",
+        "name": "link out 2",
+        "mode": "link",
+        "links": [
+            "8ebf1b93200faf34"
+        ],
+        "x": 425,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "07d227dfcf3927f9",
+        "type": "link out",
+        "z": "9c933694136fbd02",
+        "name": "link out 3",
+        "mode": "link",
+        "links": [
+            "db0aa42cbcd29bd0"
+        ],
+        "x": 505,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "98de5a515d5c1843",
+        "type": "ui_toast",
+        "z": "9c933694136fbd02",
+        "position": "dialog",
+        "displayTime": "3",
+        "highlight": "Green",
+        "sendall": true,
+        "outputs": 1,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "className": "msg.payload",
+        "topic": "SUCCESS",
+        "name": "",
+        "x": 770,
+        "y": 320,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "593f827705e960eb",
+        "type": "function",
+        "z": "9c933694136fbd02",
+        "name": "function 6",
+        "func": "\nmsg.payload = \"User berhasil disimpan\",flow.get(\"users\");\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 600,
+        "y": 340,
+        "wires": [
+            [
+                "98de5a515d5c1843"
+            ]
+        ]
+    },
+    {
+        "id": "a2988c03ead0acfe",
+        "type": "ui_table",
+        "z": "9c933694136fbd02",
+        "group": "2c067b6e2f18e4b2",
+        "name": "Data Users",
+        "order": 1,
+        "width": "0",
+        "height": "0",
+        "columns": [
+            {
+                "field": "id",
+                "title": "ID",
+                "width": "172",
+                "align": "center",
+                "formatter": "plaintext",
+                "formatterParams": {
+                    "target": "_blank"
+                }
+            },
+            {
+                "field": "username",
+                "title": "Username",
+                "width": "570",
+                "align": "center",
+                "formatter": "plaintext",
+                "formatterParams": {
+                    "target": "_blank"
+                }
+            },
+            {
+                "field": "password",
+                "title": "Password",
+                "width": "570",
+                "align": "left",
+                "formatter": "plaintext",
+                "formatterParams": {
+                    "target": "_blank"
+                }
+            },
+            {
+                "field": "fullname",
+                "title": "Fullname",
+                "width": "570",
+                "align": "left",
+                "formatter": "plaintext",
+                "formatterParams": {
+                    "target": "_blank"
+                }
+            }
+        ],
+        "outputs": 0,
+        "cts": false,
+        "x": 790,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "b2966784dc769bfc",
+        "type": "sqlite",
+        "z": "9c933694136fbd02",
+        "mydb": "e36554a311894a79",
+        "sqlquery": "fixed",
+        "sql": "select * from users;",
+        "name": "data",
+        "x": 550,
+        "y": 160,
+        "wires": [
+            [
+                "a2988c03ead0acfe"
+            ]
+        ]
+    },
+    {
+        "id": "4520c6da6aef2fc8",
+        "type": "inject",
+        "z": "9c933694136fbd02",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 370,
+        "y": 160,
+        "wires": [
+            [
+                "b2966784dc769bfc"
+            ]
+        ]
+    },
+    {
+        "id": "df9c4d88d03b2a1b",
+        "type": "ui_table",
+        "z": "9c933694136fbd02",
+        "group": "83996657551cf079",
+        "name": "Data Users",
+        "order": 1,
+        "width": "0",
+        "height": "0",
+        "columns": [
+            {
+                "field": "id",
+                "title": "ID",
+                "width": "172",
+                "align": "center",
+                "formatter": "plaintext",
+                "formatterParams": {
+                    "target": "_blank"
+                }
+            },
+            {
+                "field": "name",
+                "title": "Name",
+                "width": "570",
+                "align": "center",
+                "formatter": "plaintext",
+                "formatterParams": {
+                    "target": "_blank"
+                }
+            },
+            {
+                "field": "host",
+                "title": "Host",
+                "width": "570",
+                "align": "left",
+                "formatter": "plaintext",
+                "formatterParams": {
+                    "target": "_blank"
+                }
+            }
+        ],
+        "outputs": 0,
+        "cts": false,
+        "x": 790,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "39bf3302740bcec7",
+        "type": "sqlite",
+        "z": "9c933694136fbd02",
+        "mydb": "e36554a311894a79",
+        "sqlquery": "fixed",
+        "sql": "select * from binhost;",
+        "name": "data",
+        "x": 550,
+        "y": 220,
+        "wires": [
+            [
+                "df9c4d88d03b2a1b"
+            ]
+        ]
+    },
+    {
+        "id": "2b868548761a8623",
+        "type": "inject",
+        "z": "9c933694136fbd02",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 370,
+        "y": 220,
+        "wires": [
+            [
+                "39bf3302740bcec7"
+            ]
+        ]
+    },
+    {
+        "id": "1308360e.4fc35a",
+        "type": "serial in",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "serial": "5912c9ea.eb4668",
+        "x": 70,
+        "y": 1380,
+        "wires": [
+            [
+                "fd1152ed.8b49d",
+                "8897e372.678a4",
+                "cdfad978.a61e68",
+                "fd20bfe4.023e7"
+            ]
+        ]
+    },
+    {
+        "id": "dc05de7f.0e3b2",
+        "type": "inject",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 150,
+        "y": 60,
+        "wires": [
+            [
+                "26b641d4.50e5de",
+                "3deee039.db575",
+                "f7963a9.2d5dac8"
+            ]
+        ]
+    },
+    {
+        "id": "26b641d4.50e5de",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "Setting",
+        "func": "flow.set(\"urlReadStatus\", \"http://10.89.1.99/api/pid/table\");\nflow.set(\"urlSendWeight\", \"http://10.89.1.99/api/pid/pidatalog\");\nflow.set(\"knownWeight\", 10);\nflow.set(\"urlRealTimeWeight\", \"http://10.89.1.99/api/pid/sendWeight\");\nflow.set(\"maximumLoad\", 30);\nflow.set(\"sequenceTop\",0);\nflow.set(\"sequenceBottom\",0);\nflow.set(\"closedoor\",0);\nflow.set(\"prevData\",0.0);\nflow.set(\"lastBadgeNumber\",\"\")\nflow.set(\"lastFromBin\",\"\")\nmsg.payload = flow.get(\"knownWeight\")\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "693ffb27.aef3b4",
+        "type": "inject",
+        "z": "bd650708.eb5208",
+        "name": "Monitor API",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "1",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 230,
+        "y": 180,
+        "wires": [
+            [
+                "d0a7bf3e.8b9c6",
+                "1f5f5ee5.676501"
+            ]
+        ]
+    },
+    {
+        "id": "d0a7bf3e.8b9c6",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "Seq Program",
+        "func": "var parameter = {\n    \"object\":\"mwastebin\",\n    \"where\" :\"name=\" + flow.get(\"computerName\")\n}\n\nmsg = \n{\n    payload : parameter,\n    url : flow.get(\"urlReadStatus\")\n};\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 250,
+        "y": 220,
+        "wires": [
+            [
+                "f1c5ec90.ca22f"
+            ]
+        ]
+    },
+    {
+        "id": "3deee039.db575",
+        "type": "exec",
+        "z": "bd650708.eb5208",
+        "command": "hostname",
+        "addpay": "",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 320,
+        "y": 60,
+        "wires": [
+            [
+                "4e3f0d04.da9054"
+            ],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "4e3f0d04.da9054",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "get hostname",
+        "func": "flow.set(\"computerName\", msg.payload.trim());\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 100,
+        "y": 100,
+        "wires": [
+            [
+                "5a96fb2e.e8e1d4"
+            ]
+        ]
+    },
+    {
+        "id": "5cc9005e.d4e03",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "Sequence Top 0",
+        "func": "var sequence = flow.get(\"sequenceTop\");\nvar msg1,msg2,msg3;\nmsg.debug = msg.payload.data == undefined ? null : {\"Seq 0\":msg.payload.data};\nvar isRunning = flow.get(\"isRunning\");\nif (sequence == 0 && msg.payload.data[0].doorstatus == 1 && isRunning)\n{\n    msg2 = {payload:\"CMD,topDoor,1\\n\"};\n    msg1 = {payload:\"CMD,lampGreen,1\\n\"};\n    msg3 = {payload:\"CMD,buzzer,1\\n\"};\n    flow.set(\"sequenceTop\",10);\n    return [msg1,msg2,msg3,msg];\n}\nif (msg.debug != null)\n    return [null,null,null,msg];",
+        "outputs": 4,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 380,
+        "wires": [
+            [
+                "25d37354.19c81c"
+            ],
+            [
+                "25d37354.19c81c"
+            ],
+            [
+                "25d37354.19c81c"
+            ],
+            [
+                "ed4fcada.4f32e8"
+            ]
+        ]
+    },
+    {
+        "id": "5eb69a99.2286b4",
+        "type": "serial out",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "serial": "5912c9ea.eb4668",
+        "x": 670,
+        "y": 1720,
+        "wires": []
+    },
+    {
+        "id": "9de1b93f.9e63e8",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "Check",
+        "func": "var msg1;\nvar isRunning = flow.get(\"isRunning\");\nif (isRunning != undefined && isRunning)\n    return null;\nif (msg.statusCode != 'EHOSTUNREACH')\n{\n    \n    if (msg.payload.data != undefined && msg.payload.data.length > 0 )\n    {\n        if (msg.payload.data[0].doorstatus==0)\n            return null;\n        flow.set(\"payload\",msg.payload.data[0]);\n        flow.set(\"isRunning\",true);\n        msg1 = {payload : msg.payload}\n        return msg1;\n    }\n}\n\n",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 230,
+        "y": 320,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "163483ab.b14e7c",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "Sequence Top 10",
+        "func": "var sequence = flow.get(\"sequenceTop\");\nvar msg1,msg2,msg3;\nvar state_Sensor = msg.topSensor;// flow.get(\"topSensor\");\nvar isRunning = flow.get(\"isRunning\");\nif (sequence == 10 && msg.payload.data[0].doorstatus == 1 && isRunning)\n{\n    flow.set(\"lastBadgeNumber\",msg.payload.data[0].lastbadgeno)\n    flow.set(\"lastFromBin\",msg.payload.data[0].lastfrombinname)\n    msg1 = {payload:\"Buka Penutup Atas\"};\n    if (state_Sensor == 0)\n    {\n        flow.set(\"sequenceTop\",20);\n        msg2 = {payload:\"CMD,topDoor,0\\n\"};\n    }\n    else\n    {\n        msg2 = {payload:\"CMD,topDoor,1\\n\"};\n    }\n    return [msg1,msg2];\n    \n    \n}\n\n\n\n",
+        "outputs": 2,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 440,
+        "wires": [
+            [
+                "6cf28af1.d06894"
+            ],
+            [
+                "d5abf156.e5c64"
+            ]
+        ]
+    },
+    {
+        "id": "fd1152ed.8b49d",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "Parse",
+        "func": "var data = msg.payload.trim().split(\";\");\nvar dataKg = parseFloat(data[0]);\nvar topDoor = parseInt(data[1]);\nvar bottomDoor = parseInt(data[2]);\nvar redLamp = parseInt(data[3]);\nvar yellowLamp = parseInt(data[4]);\nvar greenLamp = parseInt(data[5]);\nvar buzzer = parseInt(data[6]);\nvar topSensor = parseInt(data[7]);\nvar bottomSensor = parseInt(data[8]);\n\nflow.set(\"dataKg\",dataKg);\nflow.set(\"topDoor\",topDoor);\nflow.set(\"bottomDoor\",bottomDoor);\nflow.set(\"redLamp\",redLamp);\nflow.set(\"yellowLamp\",yellowLamp);\nflow.set(\"greenLamp\",greenLamp);\nflow.set(\"topSensor\",topSensor);\nflow.set(\"bottomSensor\",bottomSensor);\n\nvar msg1,msg2,msg3,msg4,msg5,msg6;\nvar maxLoad = flow.get(\"maximumLoad\") || 0;\n\nmsg1 = {payload:dataKg};\n\nif (topDoor==1)\n{\n    msg2 = {payload:true};\n}\nelse\n{\n    msg2 = {payload:false};\n}\n\nif (bottomDoor==1)\n{\n    msg3 = {payload:true};\n}\nelse\n{\n    msg3 = {payload:false};\n}\n\nif (topSensor==1)\n{\n    msg4 = {payload:true};\n}\nelse\n{\n    msg4 = {payload:false};\n}\n\nif (bottomSensor==1)\n{\n    msg5 = {payload:true};\n}\nelse\n{\n    msg5 = {payload:false};\n}\n\n    msg6 = {payload:(( dataKg /maxLoad) * 30).toFixed(2) };\n \n if (yellowLamp==1)\n{\n    msg7 = {payload:true};\n}\nelse\n{\n    msg7 = {payload:false};\n} \nreturn [msg1,msg2,msg3,msg4,msg5,msg6,msg7];",
+        "outputs": 7,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 299.00003814697266,
+        "y": 1377.0000457763672,
+        "wires": [
+            [
+                "fbfc653d.c7a838",
+                "a9fb1dad.d359d"
+            ],
+            [
+                "4658e4b4.5e4b5c"
+            ],
+            [
+                "30cf294e.7d5c86"
+            ],
+            [
+                "cfca2a5a.326ab8",
+                "a22e1aa.9fd5ee8"
+            ],
+            [
+                "d040933c.47bf3"
+            ],
+            [
+                "81816193.feacf"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "e0df9818.139a58",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "Sequence Top 20",
+        "func": "var sequence = flow.get(\"sequenceTop\");\nvar msg1,msg2,msg3;\nvar state_Sensor = msg.topSensor;// flow.get(\"topSensor\");\nvar isRunning = flow.get(\"isRunning\");\nif (sequence == 20 && msg.payload.data[0].doorstatus == 1 && isRunning)\n{\n    \n    msg1 = {payload:\"Buang sampah dan Tutup pintu . .\"};\n    if (state_Sensor == 1)\n    {\n        flow.set(\"sequenceTop\",30);\n        msg1 = {payload:\"Lakukan verifikasi pada Scanner Screen\"};\n    }\n    return msg1; \n}\n\n\n\n",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 500,
+        "wires": [
+            [
+                "b9fe197f.5c1788"
+            ]
+        ]
+    },
+    {
+        "id": "9e29ef08.302c5",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "Sequence Top 30",
+        "func": "var sequence = flow.get(\"sequenceTop\");\nvar prevData = parseFloat(flow.get(\"prevData\")||0.0);\nvar dataKg = flow.get(\"dataKg\")||0;\nvar weightCalculation = 0.0;\nvar msg1;\nvar obj;\nvar isRunning = flow.get(\"isRunning\");\nvar computerName = flow.get(\"computerName\")||\"NONE\"\nvar stationName = computerName.substring(0,computerName.length - 3)\n\nif (sequence == 30 && msg.payload.data[0].doorstatus == 1 && isRunning)\n{\n    weightCalculation = dataKg - prevData; \n    obj = \n    {\n\t\t\"badgeno\": flow.get(\"lastBadgeNumber\"), \n\t\t\"logindate\" :\"\",\n\t\t\"stationname\": stationName,\n\t\t\"frombinname\":flow.get(\"lastFromBin\"),\n\t\t\"tobinname\":computerName,\n\t\t\"weight\":weightCalculation,\n\t\t\"activity\":\"Dispose\"\n\t}\n\t\n\tmsg1 = \n\t{\n\t    payload:obj,\n\t    url:flow.get(\"urlSendWeight\")\n\t    \n\t};\n\treturn msg1;\n}\n\n\n\n",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 560,
+        "wires": [
+            [
+                "304dbef8.6ebce2"
+            ]
+        ]
+    },
+    {
+        "id": "d5abf156.e5c64",
+        "type": "serial out",
+        "z": "bd650708.eb5208",
+        "name": "Arduino",
+        "serial": "5912c9ea.eb4668",
+        "x": 480,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "44e52142.c1531",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "Verify API",
+        "func": "var data = msg.payload.result;\nvar msg2 = {payload:\"\"};\nvar msg3;\nvar isRunning = flow.get(\"isRunning\");\nif (data == \"Success\" && isRunning)\n{\n    msg.debug = {\"Verify API\":data};\n    msg.payload = \"CMD,lampGreen,0\\n\";\n    flow.set(\"sequenceTop\",0);\n    flow.set(\"isRunning\",false);\n    flow.set(\"prevData\",flow.get(\"dataKg\"))\n    flow.set(\"lastBadgeNumber\",\"\")\n    flow.set(\"lastFromBin\",\"\")\n    msg3 = {payload : flow.get(\"dataKg\").toString()};\n    \n    return [msg,msg2,msg3];\n}\n",
+        "outputs": 3,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 640,
+        "wires": [
+            [
+                "21f8a4ab.7e0a0c",
+                "f67adb3e.26c8c8"
+            ],
+            [
+                "b7b3261b.89e798"
+            ],
+            [
+                "6262c4.d3d24d3c"
+            ]
+        ]
+    },
+    {
+        "id": "21f8a4ab.7e0a0c",
+        "type": "serial out",
+        "z": "bd650708.eb5208",
+        "name": "Arduino",
+        "serial": "5912c9ea.eb4668",
+        "x": 680,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "fbfc653d.c7a838",
+        "type": "ui_text",
+        "z": "bd650708.eb5208",
+        "group": "9802eb3e.7af348",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "WEIGHT",
+        "label": "",
+        "format": "<font size=\"50\">{{msg.payload}}  Kg </font>",
+        "layout": "col-center",
+        "x": 549.0000381469727,
+        "y": 1277.0000457763672,
+        "wires": []
+    },
+    {
+        "id": "21a9d9f8.3940d6",
+        "type": "ui_button",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "group": "c290d607.3e9818",
+        "order": 7,
+        "width": 9,
+        "height": 2,
+        "passthru": false,
+        "label": "<font size=\"50\"> LOCK </font>",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 290,
+        "y": 1820,
+        "wires": [
+            [
+                "7066286b.ea5bd8"
+            ]
+        ]
+    },
+    {
+        "id": "2b0b727f.92216e",
+        "type": "ui_text",
+        "z": "bd650708.eb5208",
+        "group": "bc3635cd.8c14d8",
+        "order": 1,
+        "width": "18",
+        "height": "2",
+        "name": "Instruction",
+        "label": "",
+        "format": "<font size=\"5\">{{msg.payload}}</font>",
+        "layout": "row-left",
+        "x": 290,
+        "y": 1180,
+        "wires": []
+    },
+    {
+        "id": "634a20fc.178a3",
+        "type": "ui_button",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "group": "44714676.6ac438",
+        "order": 3,
+        "width": 5,
+        "height": 1,
+        "passthru": false,
+        "label": "CALIBRATION",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 240,
+        "y": 1780,
+        "wires": [
+            [
+                "f859a132.0c264"
+            ]
+        ]
+    },
+    {
+        "id": "81816193.feacf",
+        "type": "ui_gauge",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "group": "9802eb3e.7af348",
+        "order": 2,
+        "width": "9",
+        "height": "7",
+        "gtype": "gage",
+        "title": "",
+        "label": "%",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "30",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "15%",
+        "seg2": "25%",
+        "x": 550,
+        "y": 1480,
+        "wires": []
+    },
+    {
+        "id": "cfca2a5a.326ab8",
+        "type": "ui_led",
+        "z": "bd650708.eb5208",
+        "order": 2,
+        "group": "c290d607.3e9818",
+        "width": 0,
+        "height": 0,
+        "label": "Top Sensor",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "colorForValue": [
+            {
+                "color": "#747272",
+                "value": "false",
+                "valueType": "bool"
+            },
+            {
+                "color": "#008000",
+                "value": "true",
+                "valueType": "bool"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showGlow": true,
+        "name": "Top Sensor",
+        "x": 559.0000381469727,
+        "y": 1397.0000457763672,
+        "wires": []
+    },
+    {
+        "id": "d040933c.47bf3",
+        "type": "ui_led",
+        "z": "bd650708.eb5208",
+        "order": 3,
+        "group": "c290d607.3e9818",
+        "width": 0,
+        "height": 0,
+        "label": "Bottom Sensor",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "colorForValue": [
+            {
+                "color": "#747272",
+                "value": "false",
+                "valueType": "bool"
+            },
+            {
+                "color": "#008000",
+                "value": "true",
+                "valueType": "bool"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showGlow": true,
+        "name": "Bottom Sensor",
+        "x": 569.0000381469727,
+        "y": 1437.0000457763672,
+        "wires": []
+    },
+    {
+        "id": "4658e4b4.5e4b5c",
+        "type": "ui_led",
+        "z": "bd650708.eb5208",
+        "order": 4,
+        "group": "c290d607.3e9818",
+        "width": 0,
+        "height": 0,
+        "label": "Top Door",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "colorForValue": [
+            {
+                "color": "#747272",
+                "value": "false",
+                "valueType": "bool"
+            },
+            {
+                "color": "#008000",
+                "value": "true",
+                "valueType": "bool"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showGlow": true,
+        "name": "Top Door",
+        "x": 549.0000381469727,
+        "y": 1317.0000457763672,
+        "wires": []
+    },
+    {
+        "id": "30cf294e.7d5c86",
+        "type": "ui_led",
+        "z": "bd650708.eb5208",
+        "order": 5,
+        "group": "c290d607.3e9818",
+        "width": 0,
+        "height": 0,
+        "label": "Bottom Door",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "colorForValue": [
+            {
+                "color": "#747272",
+                "value": "false",
+                "valueType": "bool"
+            },
+            {
+                "color": "#008000",
+                "value": "true",
+                "valueType": "bool"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showGlow": true,
+        "name": "Bottom Door",
+        "x": 559.0000381469727,
+        "y": 1357.0000457763672,
+        "wires": []
+    },
+    {
+        "id": "7b58ba1c.234084",
+        "type": "link out",
+        "z": "bd650708.eb5208",
+        "name": "Check API",
+        "links": [
+            "72efd873.7dee08",
+            "ebba0a99.0c9608"
+        ],
+        "x": 335,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "72efd873.7dee08",
+        "type": "link in",
+        "z": "bd650708.eb5208",
+        "name": "Check API TOP",
+        "links": [
+            "7b58ba1c.234084",
+            "9cc5e3ec.573"
+        ],
+        "x": 175,
+        "y": 380,
+        "wires": [
+            [
+                "5cc9005e.d4e03",
+                "163483ab.b14e7c",
+                "e0df9818.139a58",
+                "9e29ef08.302c5"
+            ]
+        ]
+    },
+    {
+        "id": "3cbf546a.d3a62c",
+        "type": "comment",
+        "z": "bd650708.eb5208",
+        "name": "TOP",
+        "info": "",
+        "x": 60,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "7ebf5262.61335c",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "Sequence Bottom 0",
+        "func": "var sequence = flow.get(\"sequenceBottom\");\nvar msg1,msg2,msg3;\nvar isRunning = flow.get(\"isRunning\");\nif (isRunning && sequence == 0 && msg.payload.data[0].doorstatus == 2)\n{\n    msg2 = {payload:\"CMD,bottomDoor,1\\n\"};\n    msg1 = {payload:\"CMD,lampGreen,1\\n\"};\n    msg3 = {payload:\"CMD,buzzer,1\\n\"};\n    flow.set(\"sequenceBottom\",10);\n    return [msg1,msg2,msg3];\n}\n\n\n\n",
+        "outputs": 3,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 272.00003814697266,
+        "y": 788.0000734329224,
+        "wires": [
+            [
+                "ad44c3de.dc84d"
+            ],
+            [
+                "ad44c3de.dc84d"
+            ],
+            [
+                "ad44c3de.dc84d"
+            ]
+        ]
+    },
+    {
+        "id": "ad44c3de.dc84d",
+        "type": "serial out",
+        "z": "bd650708.eb5208",
+        "name": "Arduino",
+        "serial": "5912c9ea.eb4668",
+        "x": 502.00003814697266,
+        "y": 788.0000734329224,
+        "wires": []
+    },
+    {
+        "id": "2fd6a7f9.2ae878",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "Sequence Bottom 10",
+        "func": "var sequence = flow.get(\"sequenceBottom\");\nvar msg1,msg2,msg3;\nvar state_Sensor = msg.bottomSensor; //flow.get(\"bottomSensor\");\nvar isRunning = flow.get(\"isRunning\");\nif (isRunning && sequence == 10 && msg.payload.data[0].doorstatus == 2)\n{\n    flow.set(\"lastBadgeNumber\",msg.payload.data[0].lastbadgeno)\n    flow.set(\"lastFromBin\",msg.payload.data[0].lastfrombinname)\n    msg1 = {payload:\"Buka Penutup Bawah dan Keluarkan Bin\"};\n    if (state_Sensor == 0)\n    {\n        flow.set(\"sequenceBottom\",20);\n        msg2 = {payload:\"CMD,bottomDoor,0\\n\"};\n    }\n    else\n    {\n        msg2 = {payload:\"CMD,bottomDoor,1\\n\"};\n    }\n    return [msg1,msg2];\n}\n\n",
+        "outputs": 2,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 282.00003814697266,
+        "y": 848.0000734329224,
+        "wires": [
+            [
+                "b5cfd4c1.d08be8"
+            ],
+            [
+                "486ed83e.b7be98"
+            ]
+        ]
+    },
+    {
+        "id": "642dd3ce.1bbf7c",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "Sequence Bottom 20",
+        "func": "var sequence = flow.get(\"sequenceBottom\");\nvar msg1,msg2,msg3;\nvar state_Sensor = msg.bottomSensor;//flow.get(\"bottomSensor\");\nvar state_closedoor = flow.get(\"closedoor\") || 0;\n\nvar isRunning = flow.get(\"isRunning\");\nif ( isRunning && sequence == 20 && msg.payload.data[0].doorstatus == 2)\n{\n    \n    msg1 = {payload:\"Tekan tombol Lock, dan buka penutup bawah\"};\n    if (state_Sensor == 1 && state_closedoor == 1)\n    {\n        flow.set(\"sequenceBottom\",30);\n        msg2 = {payload:\"CMD,bottomDoor,1\\n\"};\n    }\n    return [msg1,msg2];\n}\n\n\n\n",
+        "outputs": 2,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 282.00003814697266,
+        "y": 908.0000734329224,
+        "wires": [
+            [
+                "7d1e74e2.e2605c"
+            ],
+            [
+                "280f1a2b.644ad6"
+            ]
+        ]
+    },
+    {
+        "id": "334336f2.3d8b0a",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "Sequence Bottom 50",
+        "func": "var sequence = flow.get(\"sequenceBottom\");\nvar dataKg = flow.get(\"dataKg\");\nvar msg1;\nvar obj;\nvar computerName = flow.get(\"computerName\")||\"NONE\"\nvar stationName = computerName.substring(0,computerName.length - 3)\n\nvar isRunning = flow.get(\"isRunning\");\nif (isRunning && sequence == 50 && msg.payload.data[0].doorstatus == 2)\n{\n    obj = \n    {\n\t\t\"badgeno\": flow.get(\"lastBadgeNumber\"), \n\t\t\"logindate\" :\"\",\n\t\t\"stationname\": stationName,\n\t\t\"frombinname\":computerName,\n\t\t\"tobinname\":\"\",\n\t\t\"weight\":dataKg.toString(),\n\t\t\"activity\":\"Collection\"\n\t}\n\t\n\tmsg1 = \n\t{\n\t    payload:obj,\n\t    url:flow.get(\"urlSendWeight\")\n\t    \n\t};\n\treturn msg1;\n}\n\n\n\n",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 282.00003814697266,
+        "y": 1088.0000734329224,
+        "wires": [
+            [
+                "e1f5eb35.ce7b08"
+            ]
+        ]
+    },
+    {
+        "id": "486ed83e.b7be98",
+        "type": "serial out",
+        "z": "bd650708.eb5208",
+        "name": "Arduino",
+        "serial": "5912c9ea.eb4668",
+        "x": 502.00003814697266,
+        "y": 848.0000734329224,
+        "wires": []
+    },
+    {
+        "id": "49e10bc1.aaf764",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "Verify API",
+        "func": "var data = msg.payload.result;\nvar msg2={payload:\"\"};\nvar msg3;\nvar isRunning = flow.get(\"isRunning\");\nif (data == \"Success\" && isRunning)\n{\n    msg.payload = \"CMD,lampGreen,0\\n\";\n    flow.set(\"sequenceBottom\",0);\n    flow.set(\"prevData\",flow.get(\"dataKg\"));\n    flow.set(\"lastBadgeNumber\",\"\");\n    flow.set(\"lastFromBin\",\"\");\n    flow.set(\"closedoor\",0);\n    flow.set(\"isRunning\",false);\n    msg3 = {payload : flow.get(\"dataKg\").toString()};\n    \n    return [msg,msg2,msg3];\n}\n",
+        "outputs": 3,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 1160,
+        "wires": [
+            [
+                "ee277a8c.797548"
+            ],
+            [
+                "7626969a.ea3528"
+            ],
+            [
+                "db050752.2be528"
+            ]
+        ]
+    },
+    {
+        "id": "ee277a8c.797548",
+        "type": "serial out",
+        "z": "bd650708.eb5208",
+        "name": "Arduino",
+        "serial": "5912c9ea.eb4668",
+        "x": 740,
+        "y": 1020,
+        "wires": []
+    },
+    {
+        "id": "ebba0a99.0c9608",
+        "type": "link in",
+        "z": "bd650708.eb5208",
+        "name": "Check API Bottom",
+        "links": [
+            "7b58ba1c.234084",
+            "7e5a6153.1e7bb"
+        ],
+        "x": 137.00003814697266,
+        "y": 788.0000734329224,
+        "wires": [
+            [
+                "7ebf5262.61335c",
+                "2fd6a7f9.2ae878",
+                "642dd3ce.1bbf7c",
+                "334336f2.3d8b0a",
+                "cec145ae.179ca8",
+                "6a879a79.5bb074"
+            ]
+        ]
+    },
+    {
+        "id": "f3886dec.36b5a",
+        "type": "comment",
+        "z": "bd650708.eb5208",
+        "name": "BOTTOM",
+        "info": "",
+        "x": 70,
+        "y": 760,
+        "wires": []
+    },
+    {
+        "id": "cec145ae.179ca8",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "Sequence Bottom 30",
+        "func": "var sequence = flow.get(\"sequenceBottom\");\nvar msg1,msg2,msg3;\nvar state_Sensor = msg.bottomSensor;//flow.get(\"bottomSensor\");\n\nvar isRunning = flow.get(\"isRunning\");\nif (isRunning && sequence == 30 && msg.payload.data[0].doorstatus == 2)\n{\n    \n    msg1 = {payload:\"Masukkan kembali Bin container\"};\n    if (state_Sensor == 0 )\n    {\n        flow.set(\"sequenceBottom\",40);\n        msg2 = {payload:\"CMD,bottomDoor,0\\n\"};\n    }\n    return [msg1,msg2];\n}\n\n\n\n",
+        "outputs": 2,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 282.00003814697266,
+        "y": 968.0000734329224,
+        "wires": [
+            [
+                "64238d5a.806e84"
+            ],
+            [
+                "7eebb730.cc4bf8"
+            ]
+        ]
+    },
+    {
+        "id": "280f1a2b.644ad6",
+        "type": "serial out",
+        "z": "bd650708.eb5208",
+        "name": "Arduino",
+        "serial": "5912c9ea.eb4668",
+        "x": 502.00003814697266,
+        "y": 908.0000734329224,
+        "wires": []
+    },
+    {
+        "id": "7eebb730.cc4bf8",
+        "type": "serial out",
+        "z": "bd650708.eb5208",
+        "name": "Arduino",
+        "serial": "5912c9ea.eb4668",
+        "x": 502.00003814697266,
+        "y": 968.0000734329224,
+        "wires": []
+    },
+    {
+        "id": "6a879a79.5bb074",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "Sequence Bottom 40",
+        "func": "var sequence = flow.get(\"sequenceBottom\");\nvar msg1,msg2,msg3;\nvar state_Sensor = msg.bottomSensor;//flow.get(\"bottomSensor\");\n\nvar isRunning = flow.get(\"isRunning\");\nif (isRunning && sequence == 40 && msg.payload.data[0].doorstatus == 2)\n{\n    \n    msg1 = {payload:\"Tutup punutup bawah\"};\n    if (state_Sensor == 1 )\n    {\n        flow.set(\"sequenceBottom\",50);\n        msg1 = {payload:\"Lakukan verifikasi pada Scanner Screen\"};\n    }\n    return msg1;\n}\n\n\n\n",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 282.00003814697266,
+        "y": 1028.0000734329224,
+        "wires": [
+            [
+                "e9d5fde1.e63bb"
+            ]
+        ]
+    },
+    {
+        "id": "6cf28af1.d06894",
+        "type": "link out",
+        "z": "bd650708.eb5208",
+        "name": "Instruction Top 10",
+        "links": [
+            "ac1e9644.2521d8"
+        ],
+        "x": 575,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "b9fe197f.5c1788",
+        "type": "link out",
+        "z": "bd650708.eb5208",
+        "name": "Instruction Top 20",
+        "links": [
+            "ac1e9644.2521d8"
+        ],
+        "x": 575,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "b5cfd4c1.d08be8",
+        "type": "link out",
+        "z": "bd650708.eb5208",
+        "name": "Instruction Bottom 10",
+        "links": [
+            "ac1e9644.2521d8"
+        ],
+        "x": 617.0000381469727,
+        "y": 828.0000734329224,
+        "wires": []
+    },
+    {
+        "id": "7d1e74e2.e2605c",
+        "type": "link out",
+        "z": "bd650708.eb5208",
+        "name": "Instruction Bottom 20",
+        "links": [
+            "ac1e9644.2521d8"
+        ],
+        "x": 617.0000381469727,
+        "y": 888.0000734329224,
+        "wires": []
+    },
+    {
+        "id": "64238d5a.806e84",
+        "type": "link out",
+        "z": "bd650708.eb5208",
+        "name": "Instruction Bottom 30",
+        "links": [
+            "ac1e9644.2521d8"
+        ],
+        "x": 617.0000381469727,
+        "y": 948.0000734329224,
+        "wires": []
+    },
+    {
+        "id": "e9d5fde1.e63bb",
+        "type": "link out",
+        "z": "bd650708.eb5208",
+        "name": "Instruction Bottom 40",
+        "links": [
+            "ac1e9644.2521d8"
+        ],
+        "x": 617.0000381469727,
+        "y": 1028.0000734329224,
+        "wires": []
+    },
+    {
+        "id": "ac1e9644.2521d8",
+        "type": "link in",
+        "z": "bd650708.eb5208",
+        "name": "Instruction",
+        "links": [
+            "b9fe197f.5c1788",
+            "e9d5fde1.e63bb",
+            "7d1e74e2.e2605c",
+            "64238d5a.806e84",
+            "6cf28af1.d06894",
+            "b5cfd4c1.d08be8",
+            "c88b045d.664378",
+            "ba8d4f3c.b6c3c"
+        ],
+        "x": 135,
+        "y": 1180,
+        "wires": [
+            [
+                "2b0b727f.92216e"
+            ]
+        ]
+    },
+    {
+        "id": "7066286b.ea5bd8",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "func": "if (flow.get(\"sequenceBottom\") == 20)\n{\n    flow.set(\"closedoor\",1);\n}\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 1820,
+        "wires": [
+            [
+                "5eb69a99.2286b4"
+            ]
+        ]
+    },
+    {
+        "id": "df485606.81c3b8",
+        "type": "ui_button",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "group": "b287fa95.cf6238",
+        "order": 1,
+        "width": 5,
+        "height": 1,
+        "passthru": false,
+        "label": "Bottom Door",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "date",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 230,
+        "y": 1740,
+        "wires": [
+            [
+                "f70d8ce7.ff295"
+            ]
+        ]
+    },
+    {
+        "id": "12a0f77c.0b1c69",
+        "type": "ui_button",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "group": "b287fa95.cf6238",
+        "order": 3,
+        "width": 5,
+        "height": 1,
+        "passthru": false,
+        "label": "Top Door",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "date",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 220,
+        "y": 1700,
+        "wires": [
+            [
+                "965622b7.e7745"
+            ]
+        ]
+    },
+    {
+        "id": "965622b7.e7745",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "func": "if (flow.get(\"topDoor\")!= 0)\n{\n    msg.payload = \"CMD,topDoor,0\\n\"\n    \n}\n\nelse\n{\n    msg.payload = \"CMD,topDoor,1\\n\"\n    \n    \n}\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 1700,
+        "wires": [
+            [
+                "5eb69a99.2286b4"
+            ]
+        ]
+    },
+    {
+        "id": "f70d8ce7.ff295",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "func": "if (flow.get(\"bottomDoor\")== 0)\n{\n    msg.payload = \"CMD,bottomDoor,1\\n\"\n    'flow.set(\"topDoor\",1);'\n}\n\nelse\n{\n    msg.payload = \"CMD,bottomDoor,0\\n\"\n    'flow.set(\"topDoor\",0);'\n    \n}\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 1740,
+        "wires": [
+            [
+                "5eb69a99.2286b4"
+            ]
+        ]
+    },
+    {
+        "id": "f859a132.0c264",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "func": "msg.payload = \"CAL,\" + flow.get(\"knownWeight\").toString()+\"\\n\";\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 1780,
+        "wires": [
+            [
+                "5eb69a99.2286b4"
+            ]
+        ]
+    },
+    {
+        "id": "41492a9c.f8b884",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "func": "if (flow.get(\"greenLamp\")== 1)\n{\n    msg.payload = \"CMD,lampGreen,0\\n\"\n}\nelse\n{\n    msg.payload = \"CMD,lampGreen,1\\n\"\n}\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 1620,
+        "wires": [
+            [
+                "5eb69a99.2286b4"
+            ]
+        ]
+    },
+    {
+        "id": "dc8100cb.472ef",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "func": "if (flow.get(\"yellowLamp\")== 1)\n{\n    msg.payload = \"CMD,lampYellow,0\\n\"\n}\nelse\n{\n    msg.payload = \"CMD,lampYellow,1\\n\"\n}\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 1660,
+        "wires": [
+            [
+                "5eb69a99.2286b4"
+            ]
+        ]
+    },
+    {
+        "id": "c27db2bf.a92ec",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "func": "if (flow.get(\"lampRed\")== 1)\n{\n    msg.payload = \"CMD,lampRed,0\\n\"\n}\nelse\n{\n    msg.payload = \"CMD,lampRed,1\\n\"\n}\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 1860,
+        "wires": [
+            [
+                "5eb69a99.2286b4"
+            ]
+        ]
+    },
+    {
+        "id": "1a52840a.421fdc",
+        "type": "comment",
+        "z": "bd650708.eb5208",
+        "name": "API TRIG",
+        "info": "",
+        "x": 60,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "26634409.99a1dc",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "func": "msg.payload = \"TARE\\n\";\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 1580,
+        "wires": [
+            [
+                "5eb69a99.2286b4"
+            ]
+        ]
+    },
+    {
+        "id": "a22e1aa.9fd5ee8",
+        "type": "debug",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 390,
+        "y": 1500,
+        "wires": []
+    },
+    {
+        "id": "ec3ef181.12451",
+        "type": "ui_led",
+        "z": "bd650708.eb5208",
+        "order": 6,
+        "group": "c290d607.3e9818",
+        "width": 0,
+        "height": 0,
+        "label": "Status Server",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "colorForValue": [
+            {
+                "color": "#ff0000",
+                "value": "false",
+                "valueType": "bool"
+            },
+            {
+                "color": "#008000",
+                "value": "true",
+                "valueType": "bool"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showGlow": true,
+        "name": "Status Server",
+        "x": 620,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "c88b045d.664378",
+        "type": "link out",
+        "z": "bd650708.eb5208",
+        "name": "Instruction Top 20",
+        "links": [
+            "ac1e9644.2521d8"
+        ],
+        "x": 755,
+        "y": 580,
+        "wires": []
+    },
+    {
+        "id": "ba8d4f3c.b6c3c",
+        "type": "link out",
+        "z": "bd650708.eb5208",
+        "name": "Instruction Bottom 40",
+        "links": [
+            "ac1e9644.2521d8"
+        ],
+        "x": 735,
+        "y": 1140,
+        "wires": []
+    },
+    {
+        "id": "db050752.2be528",
+        "type": "file",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "filename": "/home/pi/data.log",
+        "appendNewline": false,
+        "createDir": true,
+        "overwriteFile": "true",
+        "encoding": "none",
+        "x": 712.0000381469727,
+        "y": 1188.0000734329224,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6262c4.d3d24d3c",
+        "type": "file",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "filename": "/home/pi/data.log",
+        "appendNewline": false,
+        "createDir": true,
+        "overwriteFile": "true",
+        "encoding": "none",
+        "x": 700,
+        "y": 660,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f7963a9.2d5dac8",
+        "type": "file in",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "filename": "/home/pi/data.log",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "x": 360,
+        "y": 140,
+        "wires": [
+            [
+                "1b6d2229.d0dc6e"
+            ]
+        ]
+    },
+    {
+        "id": "1b6d2229.d0dc6e",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "func": "flow.set(\"prevData\",parseFloat(msg.payload));",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 560,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d6da0385.c5b61",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "check server",
+        "func": "if (msg.statusCode != 'EHOSTUNREACH')\n{\n    msg.payload = true;\n}\nelse\n{\n    msg.payload = false;\n}\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 430,
+        "y": 260,
+        "wires": [
+            [
+                "ec3ef181.12451",
+                "f92f66fb.8dba28"
+            ]
+        ]
+    },
+    {
+        "id": "5a96fb2e.e8e1d4",
+        "type": "ui_text",
+        "z": "bd650708.eb5208",
+        "group": "c290d607.3e9818",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "BIN NO",
+        "label": "",
+        "format": "<font size=5\">{{msg.payload}}</font>",
+        "layout": "col-center",
+        "x": 740,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "25d37354.19c81c",
+        "type": "serial out",
+        "z": "bd650708.eb5208",
+        "name": "Arduino",
+        "serial": "5912c9ea.eb4668",
+        "x": 477.6666564941406,
+        "y": 331.6666564941406,
+        "wires": []
+    },
+    {
+        "id": "a9fb1dad.d359d",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "func": "if (msg.payload >= (flow.get(\"maximumLoad\")*0.85) && flow.get(\"redLamp\") == 0)\n{ \n    msg.payload = \"CMD,lampRed,1\\n\"\n    return msg;\n}\nelse if (msg.payload < (flow.get(\"maximumLoad\") * 0.85))\n{\n    if (flow.get(\"redLamp\")==1)\n    {\n        msg.payload = \"CMD,lampRed,0\\n\"\n        return msg;\n    }\n    \n}\n",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 560,
+        "y": 1220,
+        "wires": [
+            [
+                "ea3cdccc.3fab3",
+                "edbdcb5d.0699f8"
+            ]
+        ]
+    },
+    {
+        "id": "ea3cdccc.3fab3",
+        "type": "serial out",
+        "z": "bd650708.eb5208",
+        "name": "Arduino",
+        "serial": "5912c9ea.eb4668",
+        "x": 740,
+        "y": 1320,
+        "wires": []
+    },
+    {
+        "id": "edbdcb5d.0699f8",
+        "type": "debug",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 750,
+        "y": 1260,
+        "wires": []
+    },
+    {
+        "id": "14a22827.31d668",
+        "type": "ui_button",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "group": "b287fa95.cf6238",
+        "order": 5,
+        "width": 5,
+        "height": 1,
+        "passthru": false,
+        "label": "Yellow Lamp",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "date",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 230,
+        "y": 1660,
+        "wires": [
+            [
+                "dc8100cb.472ef"
+            ]
+        ]
+    },
+    {
+        "id": "5d2a7149.0eb3",
+        "type": "ui_button",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "group": "b287fa95.cf6238",
+        "order": 7,
+        "width": 5,
+        "height": 1,
+        "passthru": false,
+        "label": "Green Lamp",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "date",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 230,
+        "y": 1620,
+        "wires": [
+            [
+                "41492a9c.f8b884"
+            ]
+        ]
+    },
+    {
+        "id": "523ece38.1b284",
+        "type": "ui_button",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "group": "b287fa95.cf6238",
+        "order": 9,
+        "width": 5,
+        "height": 1,
+        "passthru": false,
+        "label": "Red Lamp",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "date",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 230,
+        "y": 1860,
+        "wires": [
+            [
+                "c27db2bf.a92ec"
+            ]
+        ]
+    },
+    {
+        "id": "3f22c461.2dd63c",
+        "type": "ui_button",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "group": "44714676.6ac438",
+        "order": 1,
+        "width": 5,
+        "height": 1,
+        "passthru": false,
+        "label": "ZERO",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "date",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 210,
+        "y": 1560,
+        "wires": [
+            [
+                "26634409.99a1dc"
+            ]
+        ]
+    },
+    {
+        "id": "1f5f5ee5.676501",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "Real time weight",
+        "func": "\nvar data = {\n    payload : \n    {\n        \"binname\" : flow.get(\"computerName\"),\n        \"weight\" : flow.get(\"dataKg\")\n    },\n    url : flow.get(\"urlRealTimeWeight\")\n}\nreturn data;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 470,
+        "y": 200,
+        "wires": [
+            [
+                "762b10ad.37091"
+            ]
+        ]
+    },
+    {
+        "id": "f67adb3e.26c8c8",
+        "type": "debug",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "debug",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 600,
+        "y": 700,
+        "wires": []
+    },
+    {
+        "id": "ed4fcada.4f32e8",
+        "type": "debug",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "debug",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 610,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "743cffe9.f186",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "func": "if (flow.get(\"topSensor\") != 0)\n{\n    msg.payload = \"0;0;0;0;0;0;0;0;\"+flow.get(\"bottomSensor\");\n    flow.set(\"topSensor\",0);\n}\nelse\n{\n    msg.payload = \"0;0;0;0;0;0;0;1;\"+flow.get(\"bottomSensor\");\n    flow.set(\"topSensor\",1);\n}\nmsg.topic = \"manual\";\nvar  msg2 = {debug : {\"Onclick Sensor Top\":flow.get(\"topSensor\")}};\nreturn [msg,msg2];",
+        "outputs": 2,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 480,
+        "y": 1920,
+        "wires": [
+            [],
+            []
+        ]
+    },
+    {
+        "id": "7aff85f1.1fcbec",
+        "type": "switch",
+        "z": "bd650708.eb5208",
+        "name": "switchConnector",
+        "property": "payload.data[0].doorstatus",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "1",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "2",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 170,
+        "y": 660,
+        "wires": [
+            [
+                "9cc5e3ec.573"
+            ],
+            [
+                "7e5a6153.1e7bb"
+            ]
+        ]
+    },
+    {
+        "id": "6bb267c5.49f8e8",
+        "type": "link out",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "links": [],
+        "x": -35,
+        "y": 640,
+        "wires": []
+    },
+    {
+        "id": "8897e372.678a4",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "func": "\nvar data = msg.payload.trim().split(\";\");\nvar topSensor = (msg.topic==\"manual\" ||true ) ? data[7] : flow.get(\"topSensor\");\nvar bottomSensor = (msg.topic==\"manual\" || true) ? data[8] : flow.get(\"bottomSensor\");\nvar isRunning = flow.get(\"isRunning\");\nvar load = flow.get(\"payload\");\nif (isRunning == undefined || !isRunning)\n    return null;\nif (load == undefined || load == null)\n    return null;\nmsg = {run:isRunning,closeDoor:flow.get(\"closedoor\"),bottomSeq: flow.get(\"sequenceBottom\"),topseq:flow.get(\"sequenceTop\"),payload: {data:[load]},topSensor: parseInt(topSensor),bottomSensor: parseInt(bottomSensor) };\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 260,
+        "y": 1260,
+        "wires": [
+            [
+                "b83284b7.cffdf8",
+                "14a6f93e.9da9c7"
+            ]
+        ]
+    },
+    {
+        "id": "b83284b7.cffdf8",
+        "type": "link out",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "links": [
+            "f5f0101.9ca6bf"
+        ],
+        "x": 375,
+        "y": 1260,
+        "wires": []
+    },
+    {
+        "id": "f5f0101.9ca6bf",
+        "type": "link in",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "links": [
+            "b83284b7.cffdf8"
+        ],
+        "x": 25,
+        "y": 660,
+        "wires": [
+            [
+                "7aff85f1.1fcbec"
+            ]
+        ]
+    },
+    {
+        "id": "9cc5e3ec.573",
+        "type": "link out",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "links": [
+            "72efd873.7dee08"
+        ],
+        "x": 315,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "7e5a6153.1e7bb",
+        "type": "link out",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "links": [
+            "ebba0a99.0c9608"
+        ],
+        "x": 325,
+        "y": 700,
+        "wires": []
+    },
+    {
+        "id": "3be47ee0.35e402",
+        "type": "link in",
+        "z": "bd650708.eb5208",
+        "name": "testLinkIn",
+        "links": [],
+        "x": 25,
+        "y": 1280,
+        "wires": [
+            [
+                "8897e372.678a4"
+            ]
+        ]
+    },
+    {
+        "id": "f0fb7ccd.f6f97",
+        "type": "link out",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "links": [],
+        "x": 545,
+        "y": 1980,
+        "wires": []
+    },
+    {
+        "id": "14a6f93e.9da9c7",
+        "type": "debug",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 370,
+        "y": 1300,
+        "wires": []
+    },
+    {
+        "id": "b7b3261b.89e798",
+        "type": "delay",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "pauseType": "delay",
+        "timeout": "5",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "outputs": 1,
+        "x": 660,
+        "y": 600,
+        "wires": [
+            [
+                "c88b045d.664378"
+            ]
+        ]
+    },
+    {
+        "id": "7626969a.ea3528",
+        "type": "delay",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "pauseType": "delay",
+        "timeout": "5",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "outputs": 1,
+        "x": 600,
+        "y": 1140,
+        "wires": [
+            [
+                "ba8d4f3c.b6c3c"
+            ]
+        ]
+    },
+    {
+        "id": "47e8f115.426b6",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "func": "if (flow.get(\"bottomSensor\") != 0)\n{\n    msg.payload = \"0;0;0;0;0;0;0;\"+flow.get(\"topSensor\")+\";0\";\n    flow.set(\"bottomSensor\",0);\n}\nelse\n{\n    msg.payload = \"0;0;0;0;0;0;0;\"+flow.get(\"topSensor\")+\";1\";\n    flow.set(\"bottomSensor\",1);\n}\nmsg.topic = \"manual\";\nvar  msg2 = {debug : {\"Onclick Sensor Bottom\":flow.get(\"bottomSensor\")}};\nreturn [msg,msg2];",
+        "outputs": 2,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 1960,
+        "wires": [
+            [],
+            []
+        ]
+    },
+    {
+        "id": "cdfad978.a61e68",
+        "type": "debug",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 180,
+        "y": 1460,
+        "wires": []
+    },
+    {
+        "id": "8fa7b045.bda13",
+        "type": "rpi-gpio out",
+        "z": "bd650708.eb5208",
+        "name": "RESET",
+        "pin": "27",
+        "set": true,
+        "level": "0",
+        "freq": "",
+        "out": "out",
+        "bcm": true,
+        "x": 460,
+        "y": 2060,
+        "wires": []
+    },
+    {
+        "id": "b8f36010.a1437",
+        "type": "ui_button",
+        "z": "bd650708.eb5208",
+        "name": "ARDUINO RESET",
+        "group": "b287fa95.cf6238",
+        "order": 11,
+        "width": 5,
+        "height": 1,
+        "passthru": false,
+        "label": "ARD RESET",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 110,
+        "y": 2200,
+        "wires": [
+            [
+                "4a4543aa.95c55c"
+            ]
+        ]
+    },
+    {
+        "id": "c3cd75e4.c43a18",
+        "type": "inject",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "x": 200,
+        "y": 2060,
+        "wires": [
+            [
+                "8fa7b045.bda13"
+            ]
+        ]
+    },
+    {
+        "id": "8c966a58.631998",
+        "type": "inject",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "false",
+        "payloadType": "bool",
+        "x": 200,
+        "y": 2120,
+        "wires": [
+            [
+                "8fa7b045.bda13"
+            ]
+        ]
+    },
+    {
+        "id": "eca37404.9a1d38",
+        "type": "debug",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 580,
+        "y": 2280,
+        "wires": []
+    },
+    {
+        "id": "31f247a9.dce868",
+        "type": "delay",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "pauseType": "delay",
+        "timeout": "1",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "outputs": 1,
+        "x": 400,
+        "y": 2360,
+        "wires": [
+            [
+                "2a05283a.af7ff8"
+            ]
+        ]
+    },
+    {
+        "id": "4a4543aa.95c55c",
+        "type": "change",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "true",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 330,
+        "y": 2260,
+        "wires": [
+            [
+                "eca37404.9a1d38",
+                "31f247a9.dce868",
+                "8fa7b045.bda13"
+            ]
+        ]
+    },
+    {
+        "id": "2a05283a.af7ff8",
+        "type": "change",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "rules": [
+            {
+                "t": "change",
+                "p": "payload",
+                "pt": "msg",
+                "from": "true",
+                "fromt": "bool",
+                "to": "false",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 610,
+        "y": 2380,
+        "wires": [
+            [
+                "eca37404.9a1d38",
+                "8fa7b045.bda13"
+            ]
+        ]
+    },
+    {
+        "id": "f1c5ec90.ca22f",
+        "type": "http request",
+        "z": "bd650708.eb5208",
+        "name": "API",
+        "method": "GET",
+        "ret": "obj",
+        "paytoqs": "query",
+        "url": "",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "authType": "",
+        "x": 230,
+        "y": 260,
+        "wires": [
+            [
+                "9de1b93f.9e63e8",
+                "d6da0385.c5b61"
+            ]
+        ]
+    },
+    {
+        "id": "304dbef8.6ebce2",
+        "type": "http request",
+        "z": "bd650708.eb5208",
+        "name": "API",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "query",
+        "url": "",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "authType": "",
+        "x": 470,
+        "y": 560,
+        "wires": [
+            [
+                "44e52142.c1531"
+            ]
+        ]
+    },
+    {
+        "id": "e1f5eb35.ce7b08",
+        "type": "http request",
+        "z": "bd650708.eb5208",
+        "name": "API",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "query",
+        "url": "",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "authType": "",
+        "x": 470,
+        "y": 1060,
+        "wires": [
+            [
+                "49e10bc1.aaf764"
+            ]
+        ]
+    },
+    {
+        "id": "762b10ad.37091",
+        "type": "http request",
+        "z": "bd650708.eb5208",
+        "name": "API",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "query",
+        "url": "",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "authType": "",
+        "x": 650,
+        "y": 180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f92f66fb.8dba28",
+        "type": "debug",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 640,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "948f31ba.c0b82",
+        "type": "inject",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "x": 120,
+        "y": 2320,
+        "wires": [
+            [
+                "4a4543aa.95c55c"
+            ]
+        ]
+    },
+    {
+        "id": "3f4f6603.451e8a",
+        "type": "ui_button",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "group": "b287fa95.cf6238",
+        "order": 13,
+        "width": 5,
+        "height": 1,
+        "passthru": false,
+        "label": "SYSTEM REBOOT",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 230,
+        "y": 2480,
+        "wires": [
+            [
+                "7db6a45d.8f371c"
+            ]
+        ]
+    },
+    {
+        "id": "f82e3c71.b60b8",
+        "type": "inject",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "x": 60,
+        "y": 1920,
+        "wires": [
+            [
+                "8b142417.ec85c8"
+            ]
+        ]
+    },
+    {
+        "id": "26ec9c5f.6d6564",
+        "type": "inject",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "false",
+        "payloadType": "bool",
+        "x": 60,
+        "y": 1980,
+        "wires": [
+            [
+                "8b142417.ec85c8"
+            ]
+        ]
+    },
+    {
+        "id": "8b142417.ec85c8",
+        "type": "change",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "enabled",
+                "pt": "msg",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 200,
+        "y": 1940,
+        "wires": [
+            [
+                "3f22c461.2dd63c",
+                "634a20fc.178a3",
+                "12a0f77c.0b1c69",
+                "df485606.81c3b8"
+            ]
+        ]
+    },
+    {
+        "id": "7db6a45d.8f371c",
+        "type": "restart",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "x": 600,
+        "y": 2480,
+        "wires": []
+    },
+    {
+        "id": "29f9e41e.8b36ac",
+        "type": "inject",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 140,
+        "y": 2680,
+        "wires": [
+            [
+                "23d0532e.f04d9c"
+            ]
+        ]
+    },
+    {
+        "id": "23d0532e.f04d9c",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "func": "flow.set(\"restarting\",false);\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 2680,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8502251e.d22c38",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "func": "let status = flow.get(\"isAlive\");\nlet restarting = flow.get(\"restarting\");\nif (restarting)\n{\n    msg.debug=\"Restarting\";\n    return [null,msg];\n}\nflow.set(\"isAlive\",false);\nif (status)\n{\n    msg.debug = \"Arduino is running\";\n    flow.set(\"isAlive2\",true);\n    return [null,msg];\n}\nelse\n{\n    msg.debug = \"Arduino is not running\";\n    let status2 = flow.get(\"isAlive2\");\n    if (status2)\n    {\n        flow.set(\"isAlive2\",false);\n        return [null,msg];\n    }\n    else\n    {\n        msg.debug = \"Restarting Arduino\";\n        msg.payload = true;\n        return [msg,msg];\n    }\n}\n",
+        "outputs": 2,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 340,
+        "y": 2560,
+        "wires": [
+            [
+                "b5ba3c79.14284",
+                "6396284b.ed83c8"
+            ],
+            [
+                "ea48a186.8f239"
+            ]
+        ]
+    },
+    {
+        "id": "ac762615.9b90a8",
+        "type": "inject",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "7",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "5",
+        "topic": "Check",
+        "payload": "",
+        "payloadType": "date",
+        "x": 170,
+        "y": 2560,
+        "wires": [
+            [
+                "8502251e.d22c38"
+            ]
+        ]
+    },
+    {
+        "id": "ea48a186.8f239",
+        "type": "debug",
+        "z": "bd650708.eb5208",
+        "name": "debug monitor restart",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "debug",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 180,
+        "y": 2620,
+        "wires": []
+    },
+    {
+        "id": "6396284b.ed83c8",
+        "type": "delay",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "pauseType": "delay",
+        "timeout": "1",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "outputs": 1,
+        "x": 540,
+        "y": 2560,
+        "wires": [
+            [
+                "5b97cc36.2da9a4"
+            ]
+        ]
+    },
+    {
+        "id": "b5ba3c79.14284",
+        "type": "rpi-gpio out",
+        "z": "bd650708.eb5208",
+        "name": "RESET",
+        "pin": "27",
+        "set": true,
+        "level": "0",
+        "freq": "",
+        "out": "out",
+        "bcm": true,
+        "x": 560,
+        "y": 2620,
+        "wires": []
+    },
+    {
+        "id": "531b470b.1b54b8",
+        "type": "delay",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "pauseType": "delay",
+        "timeout": "18",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "outputs": 1,
+        "x": 920,
+        "y": 2620,
+        "wires": [
+            [
+                "f1bce42e.4a1b48"
+            ]
+        ]
+    },
+    {
+        "id": "f1bce42e.4a1b48",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "func": "flow.set(\"restarting\",false);\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1080,
+        "y": 2620,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b0efa824.dfc528",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "func": "flow.set(\"restarting\",true);\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 740,
+        "y": 2620,
+        "wires": [
+            [
+                "531b470b.1b54b8"
+            ]
+        ]
+    },
+    {
+        "id": "5b97cc36.2da9a4",
+        "type": "change",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "false",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 720,
+        "y": 2560,
+        "wires": [
+            [
+                "b5ba3c79.14284",
+                "b0efa824.dfc528"
+            ]
+        ]
+    },
+    {
+        "id": "fd20bfe4.023e7",
+        "type": "function",
+        "z": "bd650708.eb5208",
+        "name": "",
+        "func": "let data = msg.payload;\nif (data == \"\" || data ==null || data == undefined)\n{\n    flow.set(\"isAlive\",false);\n    return msg;\n}\ndata = msg.payload.trim().split(\";\");\nif (data.length < 6)\n{\n    flow.set(\"isAlive\",false);\n    return msg;\n}\nflow.set(\"isAlive\",true);\nreturn;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 100,
+        "y": 1320,
+        "wires": [
+            []
+        ]
+    }
+]
